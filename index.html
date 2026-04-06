@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thread of Efforts 💛</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  background:linear-gradient(to bottom,#fdf6f0,#fbe4d8);
+  font-family:'Poppins',sans-serif;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding-top:80px;
+}
+
+/* Title */
+h1 {
+  position:fixed;
+  top:20px;
+  font-size:1.5em;
+}
+
+/* Container */
+.container {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:60px; /* more spacing = no overlap */
+  width:100%;
+}
+
+/* Thread */
+.thread {
+  position:relative;
+  animation:swing 3s ease-in-out infinite alternate;
+}
+
+/* Short clean thread */
+.thread::before {
+  content:"";
+  position:absolute;
+  top:-60px;   /* shorter */
+  left:50%;
+  width:2px;
+  height:60px;
+  background:#d4a373;
+}
+
+/* Notes */
+.note {
+  padding:14px;
+  border-radius:14px;
+  width:230px;
+  font-size:0.95em;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+/* Zig-zag alignment */
+.thread:nth-child(odd) {
+  align-self:flex-start;
+  margin-left:20px;
+}
+
+.thread:nth-child(even) {
+  align-self:flex-end;
+  margin-right:20px;
+}
+
+/* Colors */
+.thread:nth-child(1) .note {background:#fff1e6;}
+.thread:nth-child(2) .note {background:#fde2e4;}
+.thread:nth-child(3) .note {background:#e2ece9;}
+.thread:nth-child(4) .note {background:#e4c1f9;}
+.thread:nth-child(5) .note {background:#d0f4de;}
+.thread:nth-child(6) .note {background:#fef9c3;}
+.thread:nth-child(7) .note {background:#cdeac0;}
+.thread:nth-child(8) .note {background:#ffcfd2;}
+.thread:nth-child(9) .note {background:#dfe7fd;}
+.thread:nth-child(10) .note {background:#f1f7b5;}
+.thread:nth-child(11) .note {background:#ffe5ec;}
+
+/* Hover */
+.note:hover {
+  transform:translateY(-6px) scale(1.04);
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Swing */
+@keyframes swing {
+  from { transform:rotate(-2deg); }
+  to { transform:rotate(2deg); }
+}
+
+/* Footer */
+.footer {
+  margin:50px 0 20px;
+  font-size:0.9em;
+  text-align:center;
+}
+
+/* Particles */
+.particle {
+  position:fixed;
+  width:4px;
+  height:4px;
+  background:white;
+  opacity:0.5;
+  border-radius:50%;
+  animation:float 10s linear infinite;
+}
+
+@keyframes float {
+  from { transform:translateY(100vh); }
+  to { transform:translateY(-10vh); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🧵 Thread of Efforts</h1>
+
+<div class="container">
+
+  <div class="thread"><div class="note">Akanksha, you showed up even when you didn’t feel like it</div></div>
+
+  <div class="thread"><div class="note">You kept going despite all the doubts</div></div>
+
+  <div class="thread"><div class="note">You chose your dream again and again</div></div>
+
+  <div class="thread"><div class="note">You worked hard even when no one noticed</div></div>
+
+  <div class="thread"><div class="note">You didn’t give up on your worst days</div></div>
+
+  <div class="thread"><div class="note">You believed… even if it was just a little</div></div>
+
+  <div class="thread"><div class="note">You stayed kind through everything</div></div>
+
+  <div class="thread"><div class="note">You handled so much silently</div></div>
+
+  <div class="thread"><div class="note">You kept learning from every mistake</div></div>
+
+  <div class="thread"><div class="note">You are stronger than you think</div></div>
+
+  <div class="thread"><div class="note"><b>This is the fabric of your dream 💛</b></div></div>
+
+</div>
+
+<div class="footer">
+  Made with warmth, for you Akanksha 🌼<br>
+  – from Angel 💛
+</div>
+
+<script>
+// particles
+for(let i=0;i<25;i++){
+  let p = document.createElement("div");
+  p.className="particle";
+  p.style.left = Math.random()*100+"vw";
+  p.style.animationDuration = (5+Math.random()*5)+"s";
+  document.body.appendChild(p);
+}
+</script>
+
+</body>
+</html>
